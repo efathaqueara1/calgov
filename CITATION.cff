@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+type: software
+title: "calgov: measurement-governance checks for calibration records"
+abstract: >-
+  A standard-library Python toolkit that runs data-quality gates on
+  calibration records, validates traceability chains to a national reference,
+  performs impact analysis after an out-of-tolerance finding, seals records in
+  a hash chain and writes an audit-readiness report. The checks are
+  engineering checks; the software does not certify conformity with any
+  standard.
+authors:
+  - family-names: Haque
+    given-names: Efat Ara
+version: 0.1.0
+date-released: "2026-12-23"
+license: MIT
+keywords:
+  - calibration
+  - metrology
+  - metrological traceability
+  - data quality
+  - audit
